@@ -1,0 +1,12 @@
+{
+  "name": "reactivity-at-scale",
+  "private": true,
+  "type": "module",
+  "workspaces": ["react", "vue"],
+  "scripts": {
+    "dev:react": "npm run dev -w @reactivity-at-scale/react",
+    "dev:vue": "npm run dev -w @reactivity-at-scale/vue",
+    "typecheck": "npm run typecheck --workspaces",
+    "build": "npm run build --workspaces"
+  }
+}
