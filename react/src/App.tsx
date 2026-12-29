@@ -1,17 +1,16 @@
-import type { Row } from '../../shared/data'
-import type { Variant } from './variants'
+import { COMPONENTS, type Variant, type VariantProps } from './variants'
 
-interface AppProps {
+interface AppProps extends VariantProps {
   variant: Variant
-  initialRows: Row[]
 }
 
 export function App({ variant, initialRows }: AppProps) {
+  const List = COMPONENTS[variant]
+
   return (
     <main>
       <h1>React: {variant}</h1>
-      <p>{initialRows.length} rows loaded</p>
-      {/* TODO(day 2): render the editable list for the selected variant */}
+      {List ? <List initialRows={initialRows} /> : <p>This variant is not built yet.</p>}
     </main>
   )
 }
