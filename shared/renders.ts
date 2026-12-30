@@ -15,4 +15,6 @@ window.__renders = 0
  */
 export function countRender(): void {
   window.__renders += 1
+  console.log(window.__renders,"countRender");
+  
 }
