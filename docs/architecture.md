@@ -26,7 +26,7 @@ flowchart TD
 | Part | Job | Status |
 | --- | --- | --- |
 | `shared/` | Gives both apps the same rows, URL rules and render counter | Built |
-| `react/` | Shows one React variant at a time | Set up, variants in progress |
+| `react/` | Shows one React variant at a time | Built |
 | `vue/` | Shows one Vue variant at a time | Set up, variants planned |
 | `bench/` | Types into a row and records the input delay | Planned |
 | `results/` | Keeps the raw output of every run, never edited by hand | Planned |
