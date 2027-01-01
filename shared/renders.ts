@@ -1,10 +1,10 @@
 declare global {
   interface Window {
-    __renders: number
+    __renders: number;
   }
 }
 
-window.__renders = 0
+window.__renders = 0;
 
 /**
  * Call once each time a row's render code runs.
@@ -14,7 +14,5 @@ window.__renders = 0
  * it only observes how often rows render.
  */
 export function countRender(): void {
-  window.__renders += 1
-  console.log(window.__renders,"countRender");
-  
+  window.__renders += 1;
 }

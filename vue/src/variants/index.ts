@@ -2,6 +2,8 @@ import type { Component } from "vue";
 import type { Row } from "../../../shared/data";
 import InlineVmodel from "./InlineVmodel.vue";
 import RowComponent from "./RowComponent.vue";
+import CommitOnChange from "./CommitOnChange.vue";
+import Virtualized from "./Virtualized.vue";
 
 export const VARIANTS = [
   "inline-vmodel",
@@ -19,4 +21,6 @@ export interface VariantProps {
 export const COMPONENTS: Partial<Record<Variant, Component<VariantProps>>> = {
   "inline-vmodel": InlineVmodel,
   "row-component": RowComponent,
+  "commit-on-change": CommitOnChange,
+  virtualized: Virtualized,
 };
